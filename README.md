@@ -7,6 +7,7 @@ Notes are drafted with AI assistance from my own project work and reviewed by me
 
 | When | Topic | Note |
 |------|-------|------|
+| October 2026 | Clipping a plat's context layers without clipping the data | [Read](notes/2026-10-clipping-plat-context-layers-without-clipping-data.md) |
 | October 2026 | Matching donors to a messy free-text field for a fundraiser kiosk | [Read](notes/2026-10-matching-donors-messy-free-text-field-kiosk.md) |
 | October 2026 | Archiving rows from a visually grouped sheet | [Read](notes/2026-10-archiving-rows-from-a-visually-grouped-sheet.md) |
 | October 2026 | "The document must not be an Office file": reading a Google Sheet from Lambda | [Read](notes/2026-10-document-must-not-be-an-office-file.md) |
