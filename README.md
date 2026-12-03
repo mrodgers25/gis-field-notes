@@ -7,6 +7,7 @@ Notes are drafted with AI assistance from my own project work and reviewed by me
 
 | When | Topic | Note |
 |------|-------|------|
+| November 2026 | A .gitignore that wasn't named .gitignore | [Read](notes/2026-11-gitignore-without-the-dot.md) |
 | November 2026 | One guarded delivery notebook instead of two notebooks and two Make scenarios | [Read](notes/2026-11-one-guarded-delivery-notebook.md) |
 | October 2026 | Two schedulers, two clocks: a monthly delivery that shipped last month's data | [Read](notes/2026-10-two-schedulers-two-clocks.md) |
 | October 2026 | Clipping a plat's context layers without clipping the data | [Read](notes/2026-10-clipping-plat-context-layers-without-clipping-data.md) |
