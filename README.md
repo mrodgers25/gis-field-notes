@@ -7,6 +7,7 @@ Notes are drafted with AI assistance from my own project work and reviewed by me
 
 | When | Topic | Note |
 |------|-------|------|
+| November 2026 | An Arcade number format that dropped a digit | [Read](notes/2026-11-arcade-number-format-dropped-a-digit.md) |
 | November 2026 | Dashboards can't use Big Integer fields | [Read](notes/2026-11-dashboards-cant-use-big-integer-fields.md) |
 | November 2026 | Keeping an offline Survey123 choice list in sync with a layer | [Read](notes/2026-11-offline-survey123-choice-list-sync.md) |
 | November 2026 | A .gitignore that wasn't named .gitignore | [Read](notes/2026-11-gitignore-without-the-dot.md) |
