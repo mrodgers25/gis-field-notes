@@ -7,6 +7,7 @@ Notes are drafted with AI assistance from my own project work and reviewed by me
 
 | When | Topic | Note |
 |------|-------|------|
+| November 2026 | Overwriting the CSV doesn't update the layer published from it | [Read](notes/2026-11-overwriting-csv-doesnt-update-layer.md) |
 | November 2026 | A layer that doubled overnight: diagnosing with CreationDate | [Read](notes/2026-11-layer-doubled-overnight-creationdate.md) |
 | November 2026 | Generalizing a one-client repoint notebook into a reusable tool | [Read](notes/2026-11-generalizing-a-repoint-notebook.md) |
 | November 2026 | An Arcade number format that dropped a digit | [Read](notes/2026-11-arcade-number-format-dropped-a-digit.md) |
