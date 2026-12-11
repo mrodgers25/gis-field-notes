@@ -7,6 +7,7 @@ Notes are drafted with AI assistance from my own project work and reviewed by me
 
 | When | Topic | Note |
 |------|-------|------|
+| November 2026 | Emailing a group's members straight from an ArcGIS Online notebook | [Read](notes/2026-11-emailing-group-members-from-agol-notebook.md) |
 | November 2026 | A scheduled Lambda that ran in the wrong mode | [Read](notes/2026-11-scheduled-lambda-ran-in-wrong-mode.md) |
 | November 2026 | Overwriting the CSV doesn't update the layer published from it | [Read](notes/2026-11-overwriting-csv-doesnt-update-layer.md) |
 | November 2026 | A layer that doubled overnight: diagnosing with CreationDate | [Read](notes/2026-11-layer-doubled-overnight-creationdate.md) |
