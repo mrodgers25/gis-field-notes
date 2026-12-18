@@ -7,6 +7,7 @@ Notes are drafted with AI assistance from my own project work and reviewed by me
 
 | When | Topic | Note |
 |------|-------|------|
+| November 2026 | Two Arcade pop-up bugs that hid until the data changed | [Read](notes/2026-11-two-arcade-popup-bugs.md) |
 | November 2026 | A secured layer that rejected a valid token: the Referer header | [Read](notes/2026-11-secured-layer-referer-header.md) |
 | November 2026 | "Unterminated string": an LLM's JSON answer cut off mid-sentence | [Read](notes/2026-11-llm-json-cut-off-max-tokens.md) |
 | November 2026 | Why a weekly Lambda showed 3 runs and 3 errors | [Read](notes/2026-11-weekly-lambda-3-runs-3-errors.md) |
