@@ -7,6 +7,7 @@ Notes are drafted with AI assistance from my own project work and reviewed by me
 
 | When | Topic | Note |
 |------|-------|------|
+| November 2026 | Matching charter schools by code, not by name | [Read](notes/2026-11-matching-charter-schools-by-code.md) |
 | November 2026 | iCloud Desktop sync was reverting files in my Git repos | [Read](notes/2026-11-icloud-desktop-sync-reverting-git-repos.md) |
 | November 2026 | Two Arcade pop-up bugs that hid until the data changed | [Read](notes/2026-11-two-arcade-popup-bugs.md) |
 | November 2026 | A secured layer that rejected a valid token: the Referer header | [Read](notes/2026-11-secured-layer-referer-header.md) |
