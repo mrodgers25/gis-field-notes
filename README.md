@@ -7,6 +7,7 @@ Notes are drafted with AI assistance from my own project work and reviewed by me
 
 | When | Topic | Note |
 |------|-------|------|
+| November 2026 | Why a weekly Lambda showed 3 runs and 3 errors | [Read](notes/2026-11-weekly-lambda-3-runs-3-errors.md) |
 | November 2026 | A daily AI briefing on the health of client data systems | [Read](notes/2026-11-daily-ai-briefing-client-data-systems.md) |
 | November 2026 | Emailing a group's members straight from an ArcGIS Online notebook | [Read](notes/2026-11-emailing-group-members-from-agol-notebook.md) |
 | November 2026 | A scheduled Lambda that ran in the wrong mode | [Read](notes/2026-11-scheduled-lambda-ran-in-wrong-mode.md) |
