@@ -7,6 +7,7 @@ Notes are drafted with AI assistance from my own project work and reviewed by me
 
 | When | Topic | Note |
 |------|-------|------|
+| November 2026 | A Google Maps saved-list export has no coordinates | [Read](notes/2026-11-google-maps-saved-list-has-no-coordinates.md) |
 | November 2026 | Emailing yourself when any notebook cell fails | [Read](notes/2026-11-email-when-any-notebook-cell-fails.md) |
 | November 2026 | Matching charter schools by code, not by name | [Read](notes/2026-11-matching-charter-schools-by-code.md) |
 | November 2026 | iCloud Desktop sync was reverting files in my Git repos | [Read](notes/2026-11-icloud-desktop-sync-reverting-git-repos.md) |
