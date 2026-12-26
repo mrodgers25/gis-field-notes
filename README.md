@@ -7,6 +7,7 @@ Notes are drafted with AI assistance from my own project work and reviewed by me
 
 | When | Topic | Note |
 |------|-------|------|
+| December 2026 | Moving a demo dashboard into a client's org | [Read](notes/2026-12-moving-a-demo-dashboard-into-a-client-org.md) |
 | November 2026 | Not billing for the same scanned page twice | [Read](notes/2026-11-not-billing-twice-for-the-same-page.md) |
 | November 2026 | A DMARC record that GoDaddy silently doubled | [Read](notes/2026-11-dmarc-record-godaddy-doubled.md) |
 | November 2026 | Login works, uploads fail: diagnosing an SFTP delivery | [Read](notes/2026-11-login-works-uploads-fail-sftp.md) |
